@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "featherlite",
+  "version": "${version}",
+  "name": "FeatherLite Client",
+  "description": "Lightweight Fabric 1.20.1 client mod with HUD and Zoom (Feather-like).",
+  "authors": [
+    "You"
+  ],
+  "contact": {
+    "homepage": "",
+    "issues": ""
+  },
+  "license": "MIT",
+  "icon": "assets/featherlite/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.featherlite.client.FeatherLiteClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "fabric": "*",
+    "minecraft": "1.20.x"
+  }
+}
